@@ -23,7 +23,6 @@ prompt = ChatPromptTemplate.from_messages([
 ])
 
 chain = prompt|model
-
 while True:
     user_input= input("You: ")
     if user_input =="exit":
